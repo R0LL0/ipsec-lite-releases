@@ -3,23 +3,22 @@
     "channels": {
       "beta": {
         "notes": [
-          "Buy Pro: secure checkout in your browser; your license key is emailed to you and shown on the confirmation page",
-          "License page shows your seats and lets you name this PC",
-          "Security: signed list of revoked licenses, old copies ignored; the app only talks to the official license server"
+          "Pasted a discount code into the Activate box? IPsec Lite now recognises it and offers Redeem at checkout, with the code already filled in",
+          "After checkout, your license key (ISL1\u2026) arrives by email and on the confirmation page"
         ],
-        "released": 1796854305,
-        "sha256": "fdaea2529a10701c21b2a341b4d3dea024dc4a4284f9bc6f10427c3717c572d8",
-        "size": 31671593,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.0.4/IPsecLite-Setup-2.0.4.exe",
-        "version": "2.0.4"
+        "released": 1796856524,
+        "sha256": "90909212759bc949e420f3ae684635484c3724369e2780fbd5e19ec67edffda8",
+        "size": 31811396,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.0.5/IPsecLite-Setup-2.0.5.exe",
+        "version": "2.0.5"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1796854305,
+    "published": 1796856524,
     "revoked": [],
     "schema": 1
   },
-  "signature": "kscFV0Xqa2enZ7TKe41PyuXUDvCp3xkqSoNQknn73zovkdcM8hoXVGMkbYeCxTs6rsQKPF6hRN_NXmNNHJ7QCg"
+  "signature": "_HUyrXADPM4QB_nWrd6wz3ecef_eU4M6zWQ2Z6bpm-34D_6UDXbOk8wEyBsuQBtwecML7--hOGR6xHnYH6_UCA"
 }
