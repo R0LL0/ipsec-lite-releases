@@ -3,22 +3,23 @@
     "channels": {
       "beta": {
         "notes": [
-          "Pasted a discount code into the Activate box? IPsec Lite now recognises it and offers Redeem at checkout, with the code already filled in",
-          "After checkout, your license key (ISL1\u2026) arrives by email and on the confirmation page"
+          "Home shows your active license instead of the beta text",
+          "Your license is kept through updates and reinstalls: backup copies restore it if the saved file is missing or damaged",
+          "Uninstalling keeps your license, even if you delete profiles, settings and logs"
         ],
-        "released": 1796856524,
-        "sha256": "90909212759bc949e420f3ae684635484c3724369e2780fbd5e19ec67edffda8",
-        "size": 31811396,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.0.5/IPsecLite-Setup-2.0.5.exe",
-        "version": "2.0.5"
+        "released": 1796884729,
+        "sha256": "d1bcd50821b9d219146a73f80ff1daeb77e24b8910a264427d070e87023515e5",
+        "size": 31822909,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.0.6/IPsecLite-Setup-2.0.6.exe",
+        "version": "2.0.6"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1796856524,
+    "published": 1796884729,
     "revoked": [],
     "schema": 1
   },
-  "signature": "_HUyrXADPM4QB_nWrd6wz3ecef_eU4M6zWQ2Z6bpm-34D_6UDXbOk8wEyBsuQBtwecML7--hOGR6xHnYH6_UCA"
+  "signature": "WSUKhSCP1RPol1hWF979Wd1p4viIZ9jpma1LQOUSV2pcBxgWQCaJEtiF4AlfOYwobdagA_kkqJ2jcXmcvkOBAg"
 }
