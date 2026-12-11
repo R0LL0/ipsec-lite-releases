@@ -3,23 +3,23 @@
     "channels": {
       "beta": {
         "notes": [
-          "Home shows your active license instead of the beta text",
-          "Your license is kept through updates and reinstalls: backup copies restore it if the saved file is missing or damaged",
-          "Uninstalling keeps your license, even if you delete profiles, settings and logs"
+          "Network monitor & firewall (Pro): see which apps use the VPN, trends per app, block apps or destinations",
+          "Bypass the VPN per destination (address, network or domain) - not per app",
+          "2.1.0 Pro features: auto-connect, kill switch, per-app VPN, Windows Hello unlock, ipseclite command line"
         ],
-        "released": 1796884729,
-        "sha256": "d1bcd50821b9d219146a73f80ff1daeb77e24b8910a264427d070e87023515e5",
-        "size": 31822909,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.0.6/IPsecLite-Setup-2.0.6.exe",
-        "version": "2.0.6"
+        "released": 1796971282,
+        "sha256": "7c391d1b000ea08f02bca47b8007a11b10d7291992e53cf54b0929dac2f10c0f",
+        "size": 37844789,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.2.0/IPsecLite-Setup-2.2.0.exe",
+        "version": "2.2.0"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1796884729,
+    "published": 1796971282,
     "revoked": [],
     "schema": 1
   },
-  "signature": "WSUKhSCP1RPol1hWF979Wd1p4viIZ9jpma1LQOUSV2pcBxgWQCaJEtiF4AlfOYwobdagA_kkqJ2jcXmcvkOBAg"
+  "signature": "BI1ZUy3H3yuEvEV2FK4a1hc3AD2JF0RqF0XrVdX19f3lAVbcoS2OJlmp2f1aY-B3cU_9ICMrpICb-7QhiKDaAQ"
 }
