@@ -3,23 +3,26 @@
     "channels": {
       "beta": {
         "notes": [
-          "Network monitor & firewall (Pro): see which apps use the VPN, trends per app, block apps or destinations",
-          "Bypass the VPN per destination (address, network or domain) - not per app",
-          "2.1.0 Pro features: auto-connect, kill switch, per-app VPN, Windows Hello unlock, ipseclite command line"
+          "Host details & threat intelligence (Pro): domains, countries, flags, IP/domain details, reputation",
+          "Fixed: sorting by Reputation could crash the app; sorting is reliable in every Monitor table",
+          "Group Connections by country or app",
+          "Country watch: alerts for traffic to or from chosen countries, kept in an Alerts history",
+          "Windows notifications for alerts, with per-type switches, Do not disturb and a per-minute limit",
+          "Fixed: two-factor code sometimes rejected when the code box stayed open"
         ],
-        "released": 1796971282,
-        "sha256": "7c391d1b000ea08f02bca47b8007a11b10d7291992e53cf54b0929dac2f10c0f",
-        "size": 37844789,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.2.0/IPsecLite-Setup-2.2.0.exe",
-        "version": "2.2.0"
+        "released": 1797584374,
+        "sha256": "7b7708cf2f4c8fe98281e5fe3a153a04cf0a72e26219aa82f56fc72c4043697e",
+        "size": 44426449,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.3.0/IPsecLite-Setup-2.3.0.exe",
+        "version": "2.3.0"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1796971282,
+    "published": 1797584374,
     "revoked": [],
     "schema": 1
   },
-  "signature": "BI1ZUy3H3yuEvEV2FK4a1hc3AD2JF0RqF0XrVdX19f3lAVbcoS2OJlmp2f1aY-B3cU_9ICMrpICb-7QhiKDaAQ"
+  "signature": "8od0BVqSUK-f83bODWRsTer3RL7xJYwYJ5BRbqFoMexmI20Q5JqgJG5gh75i6WY_gzLdploUmROLAOBwJkyxAQ"
 }
