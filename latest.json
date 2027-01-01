@@ -3,23 +3,23 @@
     "channels": {
       "beta": {
         "notes": [
-          "Beta extended to 31 March 2027",
-          "Fixed: a late or wrong two-factor code could keep asking until you cancelled",
-          "Waits for a network connection at startup"
+          "Much faster connecting and disconnecting, especially on slow PCs",
+          "The VPN adapter is prepared while you type your two-factor code",
+          "Fixed: the check for other connected VPNs could give up before it finished"
         ],
-        "released": 1798764520,
-        "sha256": "410dc6507ee0e62ae09f461ce39da58daf98562396ae6635f7b9991f2fe91862",
-        "size": 44871901,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.3.1/IPsecLite-Setup-2.3.1.exe",
-        "version": "2.3.1"
+        "released": 1798767635,
+        "sha256": "571a5e6e467c5446c4d3d799ca0bd4d294964ffa39105ff17caf312b11704cf9",
+        "size": 44881085,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.3.2/IPsecLite-Setup-2.3.2.exe",
+        "version": "2.3.2"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1798764520,
+    "published": 1798767635,
     "revoked": [],
     "schema": 1
   },
-  "signature": "UX7btxO5HngI9aFrYRs9gjToxvhxXmUtL6JZ1t7MCCjvK81a6gAnh2LVz7HjY-3-ZSSt8jh4-HRkdvrh-uWCAw"
+  "signature": "w6I7ftUshLHrwsMM4pfreoT5rsBciRcmyCdFMtACuu7TZfDn5h9Xtd8YMvYLWr4UBleFpCWW4LCO7k7P7oCEAw"
 }
