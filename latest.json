@@ -3,23 +3,23 @@
     "channels": {
       "beta": {
         "notes": [
-          "Much faster connecting and disconnecting, especially on slow PCs",
-          "The VPN adapter is prepared while you type your two-factor code",
-          "Fixed: the check for other connected VPNs could give up before it finished"
+          "Cancelling a login is now almost immediate",
+          "Home and Monitor stay readable in small windows",
+          "Fixed: a failed start as administrator is tried again and explained"
         ],
-        "released": 1798767635,
-        "sha256": "571a5e6e467c5446c4d3d799ca0bd4d294964ffa39105ff17caf312b11704cf9",
-        "size": 44881085,
-        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.3.2/IPsecLite-Setup-2.3.2.exe",
-        "version": "2.3.2"
+        "released": 1798769639,
+        "sha256": "3ff9a0bc77be940ecc2465210a73b323e9cfb5c18e90dea502ecda048d3570da",
+        "size": 44886006,
+        "url": "https://github.com/R0LL0/ipsec-lite-releases/releases/download/v2.3.3/IPsecLite-Setup-2.3.3.exe",
+        "version": "2.3.3"
       }
     },
     "kill_switch": false,
     "min_supported": "2.0.1",
     "product": "ipsec-lite",
-    "published": 1798767635,
+    "published": 1798769639,
     "revoked": [],
     "schema": 1
   },
-  "signature": "w6I7ftUshLHrwsMM4pfreoT5rsBciRcmyCdFMtACuu7TZfDn5h9Xtd8YMvYLWr4UBleFpCWW4LCO7k7P7oCEAw"
+  "signature": "egC095kMmQGmzow7ZdGOevDd7j-Io_wVvPckWRu-2ZhMH-X4QTYmdyOOauoFlC6jxb0QbezkIbN0EvkgXbG7CA"
 }
